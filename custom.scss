@@ -1,0 +1,32 @@
+/*-- scss:rules --*/
+
+/* SGH Red Navbar */
+.navbar {
+  background-color: #A22A41 !important; 
+}
+
+/* White text for the brand and date */
+.navbar-brand, 
+.navbar-title, 
+.navbar-author {
+  color: white !important;
+}
+
+/* The Active Tab styling: Dark Gold with White Text */
+.nav-link.active, 
+.nav-item.show .nav-link {
+  background-color: #C1911E !important; 
+  color: white !important;           
+  font-weight: bold !important;
+}
+
+/* Inactive tabs text color */
+.nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Hover effect for inactive tabs */
+.nav-link:hover:not(.active) {
+  color: white !important;
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
